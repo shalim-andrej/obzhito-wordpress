@@ -1,0 +1,15 @@
+{
+  "repo": "obzhito-wordpress",
+  "source": "live",
+  "live_check": {
+    "url": "https://obzhito.site.je/",
+    "status": 200,
+    "title": "Обжито — дома хорошо",
+    "final_url": "https://obzhito.site.je/?i=1"
+  },
+  "desktop": "1440×960",
+  "mobile": "390×844",
+  "desktop_overflow": false,
+  "mobile_overflow": false,
+  "javascript_errors": []
+}
