@@ -69,4 +69,4 @@ python -m http.server 8080
 
 ## Автор и связь
 
-[Андрей — GitHub](https://github.com/shalim-andrej) · [MAX](https://max.ru/id591002056026_biz2) · shalim.andrej@mail.ru
+[Андрей — GitHub](https://github.com/shalim-andrej) · [MAX](https://max.ru/u/f9LHodD0cOL-UfrTsNUzC_z68r0fqBMHdlN1bYIq5WIQJ3jV0DtfmFPuHyM) · shalim.andrej@mail.ru
